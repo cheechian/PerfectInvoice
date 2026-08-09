@@ -1,0 +1,6 @@
+{
+  "name": "PerfectInvoice",
+  "description": "AI invoice extraction assistant for Boon Huat Hardware & Supplies Pte Ltd to eliminate manual data entry errors and save Madam Lim's time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
